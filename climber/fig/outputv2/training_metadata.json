@@ -1,0 +1,21 @@
+{
+  "params": {
+    "iterations": 3000,
+    "learning_rate": 0.03,
+    "depth": 7,
+    "loss_function": "RMSE",
+    "eval_metric": "RMSE",
+    "random_seed": 42,
+    "early_stopping_rounds": 100,
+    "verbose": 200
+  },
+  "random_state": 42,
+  "train_size": 6556,
+  "val_size": 2185,
+  "test_size": 2186,
+  "metrics": {
+    "mae": 4.762031182238475,
+    "rmse": 6.121683273390287,
+    "r2": 0.5964594700818979
+  }
+}
