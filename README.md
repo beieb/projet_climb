@@ -39,14 +39,6 @@ Le script `train_catboost_regression.py` permet de :
 
 ---
 
-### 👀 Prévisualisation / Test
-Le script `preview.py` permet de :
-- charger un modèle déjà entraîné
-- effectuer des prédictions
-- vérifier le comportement du modèle sur de nouvelles données
-
----
-
 ## 🛠️ Installation
 
 ### Prérequis
